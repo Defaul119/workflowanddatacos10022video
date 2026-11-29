@@ -1,0 +1,2 @@
+"Count*(Name problem)","Unique concatenate with count(Name problem)","Count*(Age problem)","Unique concatenate with count(Age problem)","Unique concatenate with count(Education)","Unique count*(Resident)","Count*(Resident ID)"
+20,"leading '(10), trailing \s(10)",143,"_ or trailing . / .0(93), negative(50)","college(250), junior college(250), under HS(49), PhD(20), postgrade by course(65), HS(328), master(15), high-school(22), under high-school(1)",509,1000

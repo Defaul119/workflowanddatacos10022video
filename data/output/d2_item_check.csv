@@ -1,0 +1,3 @@
+"Item check (before fix)","Item check (after fix)","Count*(Customer ID)"
+"match (S = T)","match",651
+"mismatch (S = T)","match",349
